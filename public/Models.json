@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "ChatGPT",
+    "description": "AI chatbot for conversations and problem solving\nHelps with coding, writing, and learning",
+    "price": 0,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg",
+    "status": "popular"
+  },
+  {
+    "id": 2,
+    "title": "Midjourney",
+    "description": "AI image generation tool from text prompts\nCreates high-quality artistic visuals",
+    "price": 10,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Midjourney_Emblem.png",
+    "status": "mostwanted"
+  },
+  {
+    "id": 3,
+    "title": "Grammarly",
+    "description": "AI writing assistant for grammar and clarity\nImproves tone and correctness instantly",
+    "price": 12,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Grammarly_logo.svg",
+    "status": "favourite"
+  },
+  {
+    "id": 4,
+    "title": "Notion AI",
+    "description": "AI-powered productivity and note-taking tool\nHelps generate content and organize ideas",
+    "price": 8,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Notion_app_logo.png",
+    "status": "popular"
+  },
+  {
+    "id": 5,
+    "title": "Canva AI",
+    "description": "Design tool with AI features for graphics\nCreates presentations, posts, and visuals easily",
+    "price": 0,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Canva_icon_2021.svg",
+    "status": "favourite"
+  },
+  {
+    "id": 6,
+    "title": "Jasper AI",
+    "description": "AI content generator for marketing and blogs\nCreates high-quality copy quickly",
+    "price": 39,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Jasper_AI_logo.png",
+    "status": "mostwanted"
+  },
+  {
+    "id": 7,
+    "title": "Runway ML",
+    "description": "AI video editing and generation platform\nUsed for creative video production",
+    "price": 15,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/RunwayML_logo.png",
+    "status": "popular"
+  },
+  {
+    "id": 8,
+    "title": "Copy.ai",
+    "description": "AI writing tool for marketing content\nGenerates ads, emails, and social media text",
+    "price": 0,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Copy.ai_logo.png",
+    "status": "favourite"
+  }
+]
