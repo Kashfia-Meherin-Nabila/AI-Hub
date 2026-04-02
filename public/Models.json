@@ -20,7 +20,7 @@
     "title": "Grammarly",
     "description": "AI writing assistant for grammar and clarity\nImproves tone and correctness instantly",
     "price": 12,
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Grammarly_logo.svg",
+    "image": "https://static-web.grammarly.com/1e6ajr2k4140/3l8VOLEbvvVktMB0iSIQyr/b20ddde96213eec62fd50ed48b145532/Frame_31613445.png?w=810",
     "status": "favourite"
   },
   {
@@ -36,7 +36,7 @@
     "title": "Canva AI",
     "description": "Design tool with AI features for graphics\nCreates presentations, posts, and visuals easily",
     "price": 0,
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Canva_icon_2021.svg",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQURXSVJcJLHRlQApPQ2jJBniDiuSsdos84MA&s",
     "status": "favourite"
   },
   {
@@ -44,7 +44,7 @@
     "title": "Jasper AI",
     "description": "AI content generator for marketing and blogs\nCreates high-quality copy quickly",
     "price": 39,
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Jasper_AI_logo.png",
+    "image": "https://substackcdn.com/image/fetch/$s_!R0x5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa007f3c8-023b-449f-af22-1372728097a3_1200x800.png",
     "status": "mostwanted"
   },
   {
@@ -52,7 +52,7 @@
     "title": "Runway ML",
     "description": "AI video editing and generation platform\nUsed for creative video production",
     "price": 15,
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/RunwayML_logo.png",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcveQ7D2U3cjKgWt0m0ZvF_vg5Xn_Xr4DAJA&s",
     "status": "popular"
   },
   {
@@ -60,7 +60,15 @@
     "title": "Copy.ai",
     "description": "AI writing tool for marketing content\nGenerates ads, emails, and social media text",
     "price": 0,
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Copy.ai_logo.png",
+    "image": "https://thepixel.ai/wp-content/uploads/2024/04/Copy.ai-logo.jpg",
+    "status": "favourite"
+  },
+  {
+    "id": 9,
+    "title": "Grok",
+    "description": "Built by xAI with real-time knowledge from X.\nHelpful, witty, and maximally truth-seeking AI.",
+    "price": 30,
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/grok-icon.png",
     "status": "favourite"
   }
 ]
